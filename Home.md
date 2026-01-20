@@ -2,7 +2,7 @@
 _A voice-first reservation assistant for Japanese restaurants_
 
 ## 1. Problem Definition
-Many traditional Japanese restaurants — especially omakase and kaiseki-style dining — require reservations to be made by phone, in Japanese.
+Many traditional Japanese restaurants, especially omakase and kaiseki-style dining, require reservations to be made by phone and in Japanese.
 
 For non-Japanese speakers, this creates a significant barrier:
 * Online booking options are rare or unavailable
@@ -55,6 +55,4 @@ The app is designed to adapt to existing restaurant workflows rather than replac
 * Gracefully handles rejections or unavailable times
 
 * Avoids excessive or disruptive calling behavior
-
-
 
