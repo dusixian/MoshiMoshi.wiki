@@ -36,7 +36,7 @@ The app is designed to adapt to existing restaurant workflows rather than replac
 
 * Handles common back-and-forth questions and confirmations
 
-3.3 Clear Reservation Outcomes
+### 3.3 Clear Reservation Outcomes
 
 * Users receive a clear result after each call:
 
@@ -48,7 +48,7 @@ The app is designed to adapt to existing restaurant workflows rather than replac
 
 * Each result includes a brief explanation of what occurred during the call
 
-3.4 Retry and Failure Handling
+### 3.4 Retry and Failure Handling
 
 * Retries calls when lines are busy
 
