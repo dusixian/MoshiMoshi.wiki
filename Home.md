@@ -1,6 +1,7 @@
 # MoshiMoshi
 _A voice-first reservation assistant for Japanese restaurants_
 
+
 ## 1. Problem Definition
 Many traditional Japanese restaurants, especially omakase and kaiseki-style dining, require reservations to be made by phone and in Japanese.
 
@@ -12,6 +13,10 @@ For non-Japanese speakers, this creates a significant barrier:
 As a result, international visitors are frequently unable to access these restaurants, even when seats are available. The difficulty is not demand, but the reservation process itself.
 
 ## 2. Our solution
+<img src="https://github.com/dusixian/MoshiMoshi/blob/main/logo.png"
+     alt="MoshiMoshi logo"
+     width="150"
+     align="right" />
 
 MoshiMoshi is an AI-powered voice assistant that places restaurant reservation phone calls in Japanese on behalf of users.
 
